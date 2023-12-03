@@ -1,1 +1,4 @@
-Welcome to the myna wiki!
+# Intro
+
+# Features
+- [Dashboard](./dashboard)
